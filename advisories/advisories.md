@@ -1,5 +1,6 @@
 ## Security Advisories
 
+* [0025](/advisories/0025.md): Mirantis Container Products and NGINX2Root: Partially Vulnerable
 * [0023](/advisories/0023.md): Remote code execution in Java runtimes (OpenJDK Base64 decoder, CVE-2026-114938 "Java4Shell") affects Mirantis OpenStack for Kubernetes (MOSK)
 * [0022](/advisories/0022.md): Host denial of service, with possible remote code execution (Linux kernel IPv4 TCP, CVE-2026-98432) affects Mirantis OpenStack for Kubernetes (MOSK) cluster nodes
 * [0021](/advisories/0021.md): Mirantis Container Products and PHP2Shell (CVE-2026-109618, CVE-2026-109619): Not Vulnerable
